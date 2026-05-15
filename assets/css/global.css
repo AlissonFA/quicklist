@@ -26,3 +26,8 @@
   --paragraph: 500 1rem/1.25rem var(--font-family);
   --link: 500 0.875rem/1rem var(--font-family);
 }
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
