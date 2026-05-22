@@ -1,0 +1,39 @@
+header {
+  & .desktop-only {
+    display: none;
+  }
+
+  & nav {
+    font: var(--link);
+    color: var(--color-brand);
+    margin-bottom: 1rem;
+  }
+
+  & h2 {
+    font: var(--title);
+    color: var(--content-primary);
+    margin-bottom: 2.75rem;
+  }
+}
+
+@media (width >= 80em) {
+  header {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    
+    & .desktop-only {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 0.4375rem;
+
+      margin-bottom: 3.875rem;
+
+      & h1 {
+        font: 700 'Sora', sans-serif;
+        color: var(--content-secondary);
+      }
+    }
+  }
+}
