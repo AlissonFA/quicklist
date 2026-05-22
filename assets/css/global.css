@@ -27,13 +27,21 @@
   --link: 500 0.875rem/1rem var(--font-family);
 }
 
+html {
+  background-color: var(--background-primary);
+}
+
+body {
+  padding: 4.875rem 2rem 10.625rem 2rem;
+}
+
 a {
   text-decoration: none;
   color: inherit;
 }
 
-body {
-  padding: 4.875rem 2rem 10.625rem 2rem;
+ul {
+  list-style: none;
 }
 
 @media (width >= 80em) {
