@@ -1,6 +1,12 @@
 main {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+
   & .items {
     margin-top: 2.5rem;
+    width: 20.4375rem;
     display: flex;
     flex-direction: column;
 
@@ -32,10 +38,12 @@ main {
 
             &:checked + .custom-checkbox {
               background-color: var(--color-brand);
+              border-color: var(--color-brand);
+              background-image: url('../icons/checked.svg');
+              background-repeat: no-repeat;
+              background-position: center;
             }
           }
-
-          /* FALTA ADICIONAR O CHECK DE QUANDO CLICA PRA MARCAR */
           & .custom-checkbox {
             width: 1rem;
             height: 1rem;
@@ -53,6 +61,32 @@ main {
       }
     }
   }
+
+  & .warning {
+    margin-top: 2.25rem;
+
+    width: 20.4375rem;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+    gap: 0.5rem;
+
+    padding: 0.75rem 0;
+
+    background-color: var(--color-danger);
+    border-radius: 0.75rem;
+
+    & .start {
+      display: flex;
+      gap: 0.5rem;
+    }
+
+    & p {
+      font: var(--label);
+      color: var(--always-white);
+    }
+  }
 }
 
 @media (width >= 80em) {
@@ -60,6 +94,7 @@ main {
     display: flex;
     align-items: center;
     justify-content: center;
+    flex-direction: column;
 
     & .items {
       width: 39.1875rem;
@@ -70,6 +105,12 @@ main {
           height: 3.0625rem;
         }
       }
+    }
+
+    & .warning {
+      justify-content: space-between;
+      width: 39.1875rem;
+      padding: 0.75rem;
     }
   }
 }
