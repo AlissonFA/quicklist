@@ -35,8 +35,13 @@
         <h2>Compras da semana</h2>
 
         <form>
-          <input type="text" placeholder="Adicione um novo item" />
-          <button>Adicionar item</button>
+          <input
+            type="text"
+            name="adicionar"
+            id="formAdd"
+            placeholder="Adicione um novo item"
+          />
+          <button type="submit" id="btnAdd">Adicionar item</button>
         </form>
       </div>
     </header>
@@ -50,7 +55,7 @@
               <span class="custom-checkbox"></span>
               Pão de forma
             </label>
-            <img src="./assets/icons/trash.svg" alt="Lixeira">
+            <img class="trash" src="./assets/icons/trash.svg" alt="Lixeira" />
           </li>
 
           <li>
@@ -59,7 +64,7 @@
               <span class="custom-checkbox"></span>
               Café preto
             </label>
-            <img src="./assets/icons/trash.svg" alt="Lixeira">
+            <img class="trash" src="./assets/icons/trash.svg" alt="Lixeira" />
           </li>
 
           <li>
@@ -68,27 +73,29 @@
               <span class="custom-checkbox"></span>
               Suco de laranja
             </label>
-            <img src="./assets/icons/trash.svg" alt="Lixeira">
+            <img class="trash" src="./assets/icons/trash.svg" alt="Lixeira" />
           </li>
-          
+
           <li>
             <label class="checkbox-container">
               <input type="checkbox" />
               <span class="custom-checkbox"></span>
               Bolacha
             </label>
-            <img src="./assets/icons/trash.svg" alt="Lixeira">
+            <img class="trash" src="./assets/icons/trash.svg" alt="Lixeira" />
           </li>
         </ul>
       </section>
 
-      <section class="warning">
+      <section class="warning hidden">
         <div class="start">
-          <img src="./assets/icons/warning.svg" alt="Aviso">
+          <img src="./assets/icons/warning.svg" alt="Aviso" />
           <p>O item foi removido da lista</p>
         </div>
-        <img src="./assets/icons/delete.svg" alt="Deletar">
+        <img class="close" src="./assets/icons/close.svg" alt="Fechar" />
       </section>
+
+      <script src="./assets/js/script.js"></script>
     </main>
   </body>
 </html>

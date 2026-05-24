@@ -38,6 +38,7 @@ header {
       border-radius: 0.75rem;
       border: none;
       background-color: var(--color-brand);
+      cursor: pointer;
 
       font: var(--label);
       color: var(--always-white);

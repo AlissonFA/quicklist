@@ -39,11 +39,12 @@ main {
             &:checked + .custom-checkbox {
               background-color: var(--color-brand);
               border-color: var(--color-brand);
-              background-image: url('../icons/checked.svg');
+              background-image: url("../icons/checked.svg");
               background-repeat: no-repeat;
               background-position: center;
             }
           }
+
           & .custom-checkbox {
             width: 1rem;
             height: 1rem;
@@ -57,6 +58,10 @@ main {
               border: 1px solid var(--border-hover);
             }
           }
+        }
+
+        & img.trash {
+          cursor: pointer;
         }
       }
     }
@@ -80,11 +85,19 @@ main {
     & .start {
       display: flex;
       gap: 0.5rem;
+
+      & p {
+        font: var(--label);
+        color: var(--always-white);
+      }
     }
 
-    & p {
-      font: var(--label);
-      color: var(--always-white);
+    & img.delete {
+      cursor: pointer;
+    }
+
+    &.hidden {
+      display: none;
     }
   }
 }
